@@ -2,12 +2,8 @@ import type { ExperienceEntry, SkillGroup } from './types'
 
 export const experience: ExperienceEntry[] = [
   {
-    id: 'codepath', title: 'Foundations of AI Engineering, Honors', organization: 'CodePath', dates: 'Spring 2026',
+    id: 'codepath', title: 'AI 101: Foundations of AI Engineering, Honors', organization: 'CodePath', dates: 'Spring 2026',
     summary: 'Completed CodePath’s AI engineering program with honors.',
-  },
-  {
-    id: 'codepath-ai-201', title: 'AI 201', organization: 'CodePath', dates: 'Enrolled',
-    summary: 'The next course in CodePath’s AI series, currently in progress.',
   },
   {
     id: 'front-desk', title: 'Front Desk Assistant', organization: 'University of Southern Mississippi', dates: 'August 2025 – Present',

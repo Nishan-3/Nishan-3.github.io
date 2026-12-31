@@ -1,9 +1,12 @@
 export type Link = { label: string; href: string }
 
+export type ProjectArea = 'backend' | 'full-stack' | 'ai-ml'
+
 export type Project = {
   id: string
   name: string
   kind: string
+  areas: ProjectArea[]
   role?: string
   description: string
   technologies: string[]

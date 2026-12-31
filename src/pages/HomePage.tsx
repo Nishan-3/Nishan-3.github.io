@@ -4,9 +4,8 @@ import { Contact } from '../components/Contact'
 import { FeaturedProject } from '../components/FeaturedProject'
 import { Hero } from '../components/Hero'
 import { Layout } from '../components/Layout'
-import { ProjectList } from '../components/ProjectList'
+import { ProjectBrowser } from '../components/ProjectBrowser'
 import { Section } from '../components/Section'
-import { mlProjects, selectedProjects } from '../content/projects'
 
 export function HomePage() {
   // Sections don't exist until React renders, so the browser can miss a link such as /#projects.
@@ -19,8 +18,7 @@ export function HomePage() {
     <Layout>
       <Hero />
       <FeaturedProject />
-      <Section id="projects" title="Selected projects"><ProjectList projects={selectedProjects} /></Section>
-      <Section id="ai-ml-projects" title="AI and machine learning" className="compact"><ProjectList projects={mlProjects} /></Section>
+      <Section id="projects" title="More projects"><ProjectBrowser /></Section>
       <Experience />
       <Education />
       <Skills />

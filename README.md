@@ -1,3 +1,9 @@
+# Nishan Thapa's portfolio
+
+Live at https://nishan-3.github.io/.
+
+The home page's scrolling timeline layout is inspired by [Prashant Basnet's portfolio](https://unisala.com/portfolio). The code, content, and scenes here are original.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
